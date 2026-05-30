@@ -630,6 +630,14 @@ a.company-label:hover {
   color: var(--text-dim);
 }
 
+.project-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
 .project-badge {
   font-size: 0.72rem;
   font-weight: 600;
@@ -639,9 +647,28 @@ a.company-label:hover {
   border-radius: 999px;
   color: var(--accent);
   white-space: nowrap;
-  flex-shrink: 0;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-dim);
+  text-decoration: none;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+
+.project-github-link:hover {
+  color: var(--accent);
+  border-color: rgba(45, 212, 191, 0.4);
 }
 
 .project-desc {
