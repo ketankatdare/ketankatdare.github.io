@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#080d17" />
 
-  <title>Ketan Katdare — Senior Software Engineer</title>
-  <meta name="description" content="Senior Software Engineer / Technical Lead with ~10 years building cloud-native backend systems on AWS. Specialising in distributed systems, cloud architecture, and security-first design. Architect of KALIQ, an AWS/.NET climate-data platform with Bedrock-powered RAG." />
+  <title>Ketan Katdare — Project Lead · Secure, High-Volume Systems on AWS</title>
+  <meta name="description" content="Project Lead with 11 years in backend and cloud systems. Architecting secure, high-volume systems on AWS (EKS, DynamoDB, S3, IAM). Hands-on GenAI with Amazon Bedrock RAG and agents." />
   <link rel="canonical" href="https://ketankatdare.github.io/" />
 
   <!-- Open Graph -->
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://ketankatdare.github.io/" />
-  <meta property="og:title"       content="Ketan Katdare — Senior Software Engineer" />
-  <meta property="og:description" content="Senior Software Engineer / Technical Lead with ~10 years building cloud-native backend systems on AWS. Distributed systems, cloud architecture, security-first design." />
+  <meta property="og:title"       content="Ketan Katdare — Project Lead · Secure, High-Volume Systems on AWS" />
+  <meta property="og:description" content="Project Lead with 11 years in backend and cloud systems. Architecting secure, high-volume systems on AWS (EKS, DynamoDB, S3, IAM). Hands-on GenAI with Amazon Bedrock RAG and agents." />
   <meta property="og:site_name"   content="Ketan Katdare" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary" />
-  <meta name="twitter:title"       content="Ketan Katdare — Senior Software Engineer" />
-  <meta name="twitter:description" content="Senior Software Engineer / Technical Lead with ~10 years building cloud-native backend systems on AWS. Distributed systems, cloud architecture, security-first design." />
+  <meta name="twitter:title"       content="Ketan Katdare — Project Lead · Secure, High-Volume Systems on AWS" />
+  <meta name="twitter:description" content="Project Lead with 11 years in backend and cloud systems. Architecting secure, high-volume systems on AWS (EKS, DynamoDB, S3, IAM). Hands-on GenAI with Amazon Bedrock RAG and agents." />
 
   <!-- Favicon -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -31,7 +31,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ketan Katdare",
-    "jobTitle": "Senior Software Engineer / Technical Lead",
+    "jobTitle": "Project Lead",
+    "worksFor": { "@type": "Organization", "name": "Persistent Systems" },
     "url": "https://ketankatdare.github.io",
     "sameAs": [
       "https://github.com/ketankatdare",
@@ -40,7 +41,8 @@
     "knowsAbout": [
       "AWS", "Cloud Architecture", "Distributed Systems",
       "C#", ".NET", "Amazon EKS", "DynamoDB", "CloudFormation",
-      "Kubernetes", "Docker", "Amazon Bedrock", "Retrieval-Augmented Generation"
+      "Kubernetes", "AWS IAM", "Cloud Security", "Amazon Bedrock",
+      "Retrieval-Augmented Generation", "AI Agents"
     ]
   }
   </script>
@@ -76,10 +78,10 @@
     <!-- HERO -->
     <section id="hero">
       <div class="hero-content">
-        <p class="hero-eyebrow">Senior Software Engineer &nbsp;/&nbsp; Technical Lead</p>
+        <p class="hero-eyebrow">Project Lead &nbsp;@&nbsp; Persistent Systems</p>
         <h1>Ketan Katdare</h1>
-        <p class="hero-tagline">Building cloud-native systems that scale, survive, and make sense.</p>
-        <p class="hero-sub">~10 years on AWS &nbsp;·&nbsp; Distributed backends &nbsp;·&nbsp; Architecture-first thinking</p>
+        <p class="hero-tagline">Architecting secure, high-volume systems on AWS.</p>
+        <p class="hero-sub">11 years &nbsp;·&nbsp; EKS · DynamoDB · IAM &nbsp;·&nbsp; .NET · Python &nbsp;·&nbsp; Hands-on GenAI</p>
         <div class="hero-actions">
           <a href="#project" class="btn btn-primary">View Featured Project</a>
           <a href="#contact" class="btn btn-outline">Get in Touch</a>
@@ -96,19 +98,22 @@
         <h2>About</h2>
         <div class="about-body">
           <p class="about-text">
-            Senior Software Engineer and Technical Lead with ~10 years of experience designing and building
-            cloud-native backend systems and distributed platforms on AWS. Strong focus on scalable architecture,
-            cost optimization, security-first design, and data-driven systems.
+            I design backend and cloud systems on AWS, with security built in from the start. I have 11 years
+            in backend and cloud engineering, and I currently drive architecture and design for a high-volume
+            enterprise document platform: <strong class="accent">40–50K documents a day</strong> through its API,
+            <strong class="accent">3–4M-document batch loads</strong> in 2–3 days several times a month, and
+            <strong class="accent">millions of searches and downloads</strong> a month, on EKS, DynamoDB and S3.
           </p>
           <p class="about-text">
-            Hands-on experience in large-scale document and file management platforms, cloud migration,
-            disaster recovery, and performance optimization. Architect of
-            <strong class="accent">KALIQ</strong> — an architecture-first AWS/.NET platform integrating
-            AI-based retrieval (RAG) using Amazon Bedrock.
+            Security-first by default: workload identity (IRSA/OIDC), credential-free CI/CD and strict
+            least-privilege IAM boundaries (AWS Security Specialty). At work I use AI assistants across design,
+            coding and review. Outside work I build GenAI systems hands-on. <strong class="accent">KALIQ</strong>,
+            my personal architecture project, is a dataset-scoped RAG pipeline and tool-using agent on Amazon Bedrock.
           </p>
           <p class="about-text">
-            Particularly interested in cloud architecture, distributed systems, AI-enabled platforms,
-            platform reliability, and security-aware engineering.
+            Before cloud, I spent years on industrial software: PLC motion control, servo control and C#
+            computational geometry for inspection machines. That's why climate, energy and manufacturing are
+            the domains I'm working towards.
           </p>
         </div>
       </div>
@@ -127,7 +132,8 @@
               <span>Cloud-Native Architecture</span>
               <span>System Design &amp; Tradeoffs</span>
               <span>Scalable API Design</span>
-              <span>High-Scale Document Platforms</span>
+              <span>High-Volume Ingestion Design</span>
+              <span>Architecture Decision Records</span>
             </div>
           </div>
 
@@ -170,12 +176,13 @@
           </div>
 
           <div class="skill-group">
-            <h3>AI &amp; Engineering Productivity</h3>
+            <h3>AI &amp; GenAI</h3>
             <div class="tags">
               <span>Amazon Bedrock</span>
               <span>Embeddings-based Retrieval</span>
               <span>Retrieval-Augmented Generation (RAG)</span>
-              <span>GitHub Copilot</span>
+              <span>Agents with Tool Use</span>
+              <span>AI-assisted SDLC (GitHub Copilot)</span>
             </div>
           </div>
 
@@ -183,9 +190,9 @@
             <h3>Security</h3>
             <div class="tags">
               <span>Least Privilege IAM</span>
-              <span>Secure Workload Identity</span>
+              <span>Workload Identity (IRSA / OIDC)</span>
+              <span>Credential-free CI/CD</span>
               <span>Security-first Architecture</span>
-              <span>Disaster Recovery &amp; Resilience</span>
             </div>
           </div>
 
@@ -221,14 +228,14 @@
                 </div>
               </div>
               <ul>
-                <li>Led design and delivery of scalable cloud-native backend systems for a large enterprise platform — handling complex data workflows, high-throughput processing, and bulk operations</li>
-                <li>Led cloud-native architecture and implementation using .NET and AWS services</li>
-                <li>Contributed to on-premises to AWS cloud migration, improving scalability and reducing heavy data processing time by approximately <strong>75%</strong></li>
-                <li>Improved platform cost efficiency through compute tuning and storage archival aligned to compliance requirements</li>
-                <li>Contributed to disaster recovery planning and implementation to strengthen platform resilience and business continuity</li>
-                <li>Built and maintained services and workloads on Kubernetes / Amazon EKS</li>
-                <li>Designed DynamoDB data models aligned to access patterns and application workflows</li>
-                <li>Led a team of engineers — responsible for planning, task breakdown, estimations, and delivery governance across development, QA, DevOps, and leadership stakeholders</li>
+                <li><strong>Architecture &amp; design</strong> — Drive architecture and design decisions for a high-volume enterprise document platform on AWS; a team of 5–6 engineers builds to these designs</li>
+                <li><strong>High-volume ingestion</strong> — Designed the ingestion architecture: an API path handling <strong>40–50K documents/day</strong> and a bulk path that processes <strong>3–4M-document batches in 2–3 days</strong>, run 3–5 times a month</li>
+                <li><strong>Read path at scale</strong> — Serves <strong>millions of searches and downloads a month</strong> from DynamoDB single-table metadata modelled on access patterns, with document content in S3</li>
+                <li><strong>Migration</strong> — Led the on-prem to AWS migration; moving document binaries out of database blob storage into S3 removed the file-transfer bottleneck and cut total processing time by <strong>75%</strong></li>
+                <li><strong>Security by design</strong> — OIDC-based credential-free CI/CD, IRSA workload identity and least-privilege IAM separation across platform, workload and pipeline boundaries; no long-lived keys in the delivery path</li>
+                <li><strong>Reliability</strong> — EKS workload design, right-sizing and operational runbooks</li>
+                <li><strong>Technical leadership</strong> — Author ADRs, run architecture and code reviews, and lead architecture walkthroughs with the client and 20+ cloud, DevOps and product stakeholders</li>
+                <li><strong>AI-assisted engineering</strong> — Use AI coding assistants across design, development and code review (GitHub Copilot certified, GH-300)</li>
               </ul>
             </div>
           </div>
@@ -261,8 +268,8 @@
                 <li>Led a small engineering team (2–3 developers) as Technical Lead — guiding architecture decisions, mentoring engineers, and conducting technical reviews</li>
                 <li>Designed and developed a <strong>precision inspection platform</strong> combining PLC motion control, sensor-driven measurement, and C# computational geometry</li>
                 <li>Integrated <strong>4-axis servo control</strong>, manual/auto workflows, emergency-stop handling, and machine interlocks for safe real-time operation</li>
-                <li>Implemented probe-data processing and math-heavy algorithms (trigonometry, polynomial equations, matrices) for <strong>high-accuracy measurement at micrometre tolerances</strong></li>
-                <li>Assisted migration from shared hosting to AWS to address availability and business continuity concerns</li>
+                <li>Implemented probe-data processing and math-heavy algorithms (trigonometry, polynomial equations, matrices) for a CNC gear-inspection machine designed to measure at <strong>micrometre tolerances</strong></li>
+                <li>Led a client migration from shared hosting to AWS to address availability and business continuity concerns</li>
               </ul>
             </div>
           </div>
@@ -291,7 +298,8 @@
           </div>
 
           <p class="project-desc">
-            Designed and built a CloudFormation-based AWS platform for climate-data ingestion, normalization,
+            A personal architecture project: I designed, built and deployed it end to end on AWS, tested it, then
+            tore the environment down. It is a CloudFormation-based AWS platform for climate-data ingestion, normalization,
             Dataset Card generation, and dataset-scoped Bedrock-powered RAG using .NET, EKS, DynamoDB, and S3.
             Built with deliberate constraints: CloudFormation-only infrastructure, cost-aware setup, deterministic
             batch pipeline, and provenance-aware retrieval with citations. The goal was not a flashy AI demo —
@@ -323,6 +331,10 @@
             </div>
             <div class="highlight">
               <span class="highlight-icon" aria-hidden="true">◈</span>
+              <span>Amazon Bedrock agent with tool use</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-icon" aria-hidden="true">◈</span>
               <span>Provenance-aware retrieval with citations — grounded answers, not hallucinations</span>
             </div>
             <div class="highlight">
@@ -339,7 +351,7 @@
             </div>
             <div class="highlight">
               <span class="highlight-icon" aria-hidden="true">◈</span>
-              <span>Cost-conscious architecture: minimal footprint, deliberate constraints, explicit tradeoffs</span>
+              <span>Cost-aware network design: no NAT Gateway, deliberate constraints, tradeoffs recorded as ADRs</span>
             </div>
           </div>
 
@@ -352,6 +364,7 @@
             <span>S3</span>
             <span>Amazon Bedrock</span>
             <span>RAG</span>
+            <span>Agents</span>
             <span>GitHub Actions</span>
             <span>OIDC</span>
           </div>
@@ -397,28 +410,30 @@
             <p class="cert-name">Security+</p>
           </div>
 
-          <div class="cert-card" style="--cc: #8b5cf6;">
+          <div class="cert-card" style="--cc: #FF9900;">
             <div class="cert-top">
-              <span class="cert-org">Simplilearn</span>
-              <a class="cert-ext-link" href="https://www.simplilearn.com/cyber-security-expert-master-program-training-course" target="_blank" rel="noopener noreferrer" aria-label="Simplilearn Cyber Security Expert program page">
+              <span class="cert-org">Amazon Web Services</span>
+              <a class="cert-ext-link" href="https://aws.amazon.com/certification/certified-developer-associate/" target="_blank" rel="noopener noreferrer" aria-label="AWS Certified Developer – Associate page">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
             </div>
-            <p class="cert-name">Cyber Security Expert</p>
-            <span class="cert-badge">Expert Program</span>
+            <p class="cert-name">Developer</p>
+            <span class="cert-badge">Associate</span>
+          </div>
+
+          <div class="cert-card" style="--cc: #8b5cf6;">
+            <div class="cert-top">
+              <span class="cert-org">GitHub</span>
+              <a class="cert-ext-link" href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/" target="_blank" rel="noopener noreferrer" aria-label="GitHub Copilot certification page">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+            <p class="cert-name">GitHub Copilot</p>
+            <span class="cert-badge">GH-300</span>
           </div>
 
         </div>
 
-        <div class="training">
-          <p class="training-label">Training &amp; Foundational Exposure</p>
-          <div class="tags">
-            <span>CISSP</span>
-            <span>CISM</span>
-            <span>CISA</span>
-            <span>CEH</span>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -427,7 +442,7 @@
       <div class="container">
         <h2>Get in Touch</h2>
         <p class="contact-sub">
-          Open to architecture, platform engineering, and senior backend / cloud engineering roles.
+          Open to architect and Staff / Principal engineer roles: hands-on design, not people management. Pune or remote.
         </p>
         <div class="contact-links">
 
